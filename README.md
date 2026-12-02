@@ -1,31 +1,17 @@
 [README.md](https://github.com/user-attachments/files/35425972/README.md)
-32 SERVO CONTROLLER V2 - THIS IS A WORK IN PROGRESS, POSTING FOR ANYONE THAT CARES
+32 SERVO CONTROLLER V2 - THIS IS A WORK IN PROGRESS. PARTS AND FIRMWARE WILL CHANGE.
 
+New Features in V2
 
-
-New Features in v2
-
-\--------------------------------------------------------------------------------------------------------------------
-
-Re-designed layout, better usb-c placement
-
-STM32 dedicated servo driver (TRUE 12BIT RESOLUTION)
-
-onboard microphone and stereo amplifiers
-
-Full color TFT @ 324x240
-
-Onboard GPS/GLONASS receiver
-
-OV5640 camera support
-
-microSD card slot on the bottom
-
-onboard button pad (it broke during testing so i might scrap this pad. looks nice and had potential but too fragile)
-
-Support for many I2C add on sensors. CO2, Air Quality, Thermal Camera, GPS
-
-Runs DOOM and other silly games
-
-Onboard Aircraft Tracker
-
+- Re-designed layout, better usb-c placement
+- Jumper for powering servos from usb-c
+- STM32 dedicated servo driver (TRUE 12BIT RESOLUTION, PCA9685 chips do not actually do 12bit)
+- Onboard microphone and stereo amplifiers. For 4Ohm speakers.
+- Full color TFT @ 324x240
+- Onboard GPS/GLONASS receiver
+- OV5640 camera support
+- microSD card slot for sequence/music/file storage
+- Onboard button pad (it broke during testing, finding a better option now)
+- Support for many add on I2C sensors: CO2, Air Quality, Thermal Camera, GPS
+- Runs DOOM and other simple games
+- Onboard Aircraft Tracker, MP3 Player/Internet Radio via Sonos, Sound recorder, Servo Tester app, IMU to servo app, Face tracker, AI Voice using Gemini, Weather app
