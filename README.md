@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35425972/README.md)
 32 SERVO CONTROLLER V2 - THIS IS A WORK IN PROGRESS. PARTS AND FIRMWARE WILL CHANGE.
 
 New Features in V2
