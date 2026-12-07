@@ -1,6 +1,10 @@
-32 SERVO CONTROLLER V2 - THIS PRODUCT IS STILL IN DEVELOPMENT. PARTS AND FIRMWARE MAY CHANGE.
+# 32 SERVO CONTROLLER V2 - THIS PRODUCT IS STILL IN DEVELOPMENT
 
-!!!New Features in V2!!!
+![alt text](https://github.com/endurancerc/32_Servo_Controller_v2/blob/main/32SC_V2_BACK.png?raw=true)
+
+
+
+## New Features in V2
 
 - Re-designed layout, better usb-c placement.
 - Jumper for powering servos from USB-C or powering the board and servos from an external +5VDC source.
