@@ -15,5 +15,5 @@
 - microSD card slot for sequence/music/file storage
 - Onboard button pad (the current pad broke during testing after a few button presses). Using a higher quality button/joystick
 - Support for many add on I2C sensors: CO2, Air Quality, Thermal Camera, GPS. The I2C expander is QWIIC/STEMMA compatible (must use the proper crossover cable from SparkFun or Adafruit)
-- Runs DOOM and other simple games, interactive scenes. Silly stuff just for fun
+- Runs DOOM and other simple games, interactive scenes
 - Onboard Aircraft Tracker, MP3 Player/Internet Radio via Sonos, Sound recorder, Servo Tester app, IMU to servo app, Face tracker, AI Voice using Gemini, Weather app
